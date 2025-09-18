@@ -1,0 +1,7 @@
+@if (countryData) {
+<div style="width: 800px; height: 400px; margin: auto">
+  <h3>{{ countryName }} - Covid Stats</h3>
+  <canvas baseChart [data]="{ labels: chartLabels, datasets: chartDatasets }" [type]="chartType">
+  </canvas>
+</div>
+}
